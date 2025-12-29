@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sell Car - Votre concession automobile</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f9f9f9;
+        color: #333;
+    }
+    header {
+        background-color: #222;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+    header img {
+        max-width: 200px;
+        height: auto;
+        display: block;
+        margin: 0 auto 10px;
+    }
+    nav {
+        background-color: #444;
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        justify-content: center;
+    }
+    nav li {
+        margin: 0;
+    }
+    nav a {
+        display: block;
+        padding: 15px 20px;
+        color: white;
+        text-decoration: none;
+        transition: background 0.3s;
+    }
+    nav a:hover {
+        background-color: #666;
+    }
+    section {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    h2 {
+        color: #222;
+    }
+    .contact-info p {
+        margin: 5px 0;
+    }
+    .slider-container {
+        position: relative;
+        max-width: 900px;
+        margin: auto;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+    .slider-track {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+    }
+
+    /* ✅ SEULE MODIFICATION : dimensionnement des images */
+    .slider-track img {
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+    .slider-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: rgba(50,50,50,0.5);
+        border: none;
+        color: white;
+        font-size: 2rem;
+        padding: 10px;
+        cursor: pointer;
+        border-radius: 50%;
+    }
+    .slider-btn.left { left: 10px; }
+    .slider-btn.right { right: 10px; }
+
+    iframe {
+        width: 100%;
+        height: 500px;
+        border: none;
+    }
+    footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+    .button {
+        display: inline-block;
+        background-color: #F90;
+        color: white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        margin-top: 10px;
+    }
+    .button:hover {
+        background-color: #333;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="https://img.leboncoin.fr/api/v1/lbcpb1/images/07/bb/c1/07bbc180-8065-4e8a-bf4d-2bd080fe2c74?rule=bo-picture-750x500-jpg" alt="Logo Sell Car">
+    <h1>Sell Car</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#presentation">Présentation</a></li>
+        <li><a href="#stock">Véhicules en stock</a></li>
+        <li><a href="#garage">Le garage</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="presentation">
+    <h2>Présentation</h2>
+    <p>SELL CAR vous accompagne dans l'acquisition de votre prochain véhicule, particulier ou utilitaire avec financement possible ; mais vous propose aussi tous les services liés à l'automobile tels que le rachat de votre ancien véhicule, l'entretien et réparation de votre véhicule, une préparation intérieur et extérieur de votre véhicule à la perfection, ainsi qu'un service de carrosserie. Tous nos véhicules sont systématiquement garantis 6 mois, avec une extension possible jusqu'à 48 mois. Nous vous faciliterons également les démarches liés à la vente de votre véhicule. Tous nos véhicules sont issus de la location longue durée et possèdent un historique complet et sont contrôlés et révisés pour la vente.</p>
+</section>
+
+<section id="stock">
+    <h2>Véhicules en stock</h2>
+    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTdOdukJkElkMFo7wIjV4oKS9GffmPqmCtZizcn0BcjdM5QOY7h_CDQgFnxCK3SBelqCgOHiW1vL1vT/pubhtml?widget=true&amp;headers=false"></iframe>
+    <a class="button" href="https://www.leboncoin.fr/boutique/6046620/sell_car.htm" target="_blank">Voir nos véhicules sur Leboncoin</a>
+</section>
+
+<section id="garage">
+    <h2>Le garage</h2>
+    <div class="slider-container">
+        <button class="slider-btn left">&#10094;</button>
+        <div class="slider-track">
+            <img src="https://static.where-e.com/France/Sell-Car_3cd04b84f4e5bc4ac17ea85447bc4e03.jpg" alt="Garage 1">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipO_diUIZtgCViw7bqwX9L61Y0nbjrJgCxO6HAXF=s1360-w1360-h1020" alt="Garage 2">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwmx1Xfqmo9Wmdxu9Qu6gu7RDrMf5k-NwE7wS-QaDrmrNNiUrIXn4I-g-D6YPfoUgOOqnJi8lHWxBkbewqU-Wt30uJTbpvPZcuSB9Zp_6wLP_j3D44XVziyrE64MVwKRVSRfc_Y=s1360-w1360-h1020" alt="Garage 3">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipOnc9_6LYTSeL-DEocs7IypHIW-41zngdXchoFC=s1360-w1360-h1020" alt="Garage 4">
+        </div>
+        <button class="slider-btn right">&#10095;</button>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-info">
+        <p>Adresse : 173 Avenue Vaillant Couturier, 93220 Gagny</p>
+        <p>Téléphone : 06 51 33 59 26</p>
+        <p>Email : <a href="mailto:sellcar.pro93@gmail.com">sellcar.pro93@gmail.com</a></p>
+        <p>Horaires : Lundi au Samedi, 9h30 à 18h30</p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Sell Car - Tous droits réservés
+</footer>
+
+<script>
+    const track = document.querySelector('.slider-track');
+    const slides = Array.from(track.children);
+    const nextBtn = document.querySelector('.slider-btn.right');
+    const prevBtn = document.querySelector('.slider-btn.left');
+    let index = 0;
+
+    function updateSlider() {
+        track.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    nextBtn.addEventListener('click', () => {
+        index = (index + 1) % slides.length;
+        updateSlider();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        index = (index - 1 + slides.length) % slides.length;
+        updateSlider();
+    });
+
+    setInterval(() => {
+        index = (index + 1) % slides.length;
+        updateSlider();
+    }, 5000);
+</script>
+
+</body>
+</html>
