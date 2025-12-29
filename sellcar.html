@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Car - Concessionnaire Automobile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 15px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a.active {
+            text-decoration: underline;
+        }
+        section {
+            padding: 40px 10%;
+            background-color: #fff;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+        }
+        p {
+            line-height: 1.6;
+        }
+        iframe {
+            width: 100%;
+            border: none;
+            height: 500px;
+            margin-top: 20px;
+        }
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px 10%;
+        }
+        .btn-leboncoin {
+            display: inline-block;
+            margin-top: 20px;
+            background-color: #ff6f00;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            text-align: center;
+        }
+        .btn-leboncoin:hover {
+            background-color: #e65c00;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <!-- Logo depuis le lien Leboncoin -->
+        <img src="https://img.leboncoin.fr/api/v1/lbcpb1/images/07/bb/c1/07bbc180-8065-4e8a-bf4d-2bd080fe2c74?rule=bo-picture-750x500-jpg" alt="Sell Car Logo">
+    </div>
+    <nav>
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="#voitures">Voitures en stock</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="accueil">
+    <h1>Bienvenue chez Sell Car</h1>
+    <p><strong>Sell Car</strong> est votre concessionnaire automobile de confiance. Nous sélectionnons avec soin chaque véhicule pour vous offrir la meilleure qualité au meilleur prix. Que vous recherchiez une voiture neuve ou d'occasion, nous avons une large gamme adaptée à tous les budgets et styles de conduite.</p>
+    <p>Notre équipe passionnée met un point d’honneur à vous accompagner dans votre projet automobile, de la première visite à la remise des clés. Chez <strong>Sell Car</strong>, votre satisfaction est notre priorité.</p>
+    <p>Découvrez nos offres exclusives, nos services après-vente et rejoignez notre communauté de clients satisfaits.</p>
+</section>
+
+<section id="voitures">
+    <h2>Nos voitures en stock</h2>
+    <p>Consultez notre catalogue de voitures disponibles, mis à jour automatiquement depuis Google Sheets :</p>
+
+    <!-- Google Sheet intégré -->
+    <iframe 
+        src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTdOdukJkElkMFo7wIjV4oKS9GffmPqmCtZizcn0BcjdM5QOY7h_CDQgFnxCK3SBelqCgOHiW1vL1vT/pubhtml?widget=true&amp;headers=false"
+        width="100%" 
+        height="500">
+    </iframe>
+
+    <!-- Bouton Leboncoin -->
+    <p style="text-align:center;">
+        <a href="https://www.leboncoin.fr/boutique/6046620/sell_car.htm" target="_blank" class="btn-leboncoin">
+            Voir nos annonces sur Leboncoin
+        </a>
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contactez-nous</h2>
+    <p>Pour toute demande d'information, n'hésitez pas à nous contacter :</p>
+    <p>📞 Téléphone : 06 51 33 59 26</p>
+    <p>📧 Email : <a href="mailto:sellcar.pro93@gmail.com">sellcar.pro93@gmail.com</a></p>
+    <p>📍 Adresse : 173 Avenue Vaillant Couturier, 93220 Gagny</p>
+    <p>Vous pouvez également nous envoyer un message directement via notre formulaire de contact en ligne pour obtenir un devis ou planifier un essai.</p>
+</section>
+
+<footer>
+    &copy; 2025 Sell Car. Tous droits réservés.
+</footer>
+
+<script>
+    // Script simple pour mettre à jour l'onglet actif
+    const navLinks = document.querySelectorAll('nav a');
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            navLinks.forEach(l => l.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+</script>
+
+</body>
+</html>
